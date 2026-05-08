@@ -1,0 +1,14 @@
+# Dependencias de Node.js (¡Muy importante!)
+node_modules/
+
+# Archivos de error de npm
+npm-debug.log
+yarn-error.log
+
+# Variables de entorno
+.env
+
+# Archivos de compilación móvil (Expo / React Native)
+.expo/
+dist/
+build/
